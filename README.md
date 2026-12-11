@@ -20,6 +20,7 @@ This repository is designed to:
 
 ## 📝 Notes
 
+- Written notes (course and book summaries, concepts, system design) moved to my Obsidian vault in December 2026. This repository now holds the code: exercises, demos, and mini-projects. The `README.md` files that remain explain how to run each example.
 - Mentions of specific courses or certifications (e.g., "Zero To Mastery") indicate structured learning paths I have followed.
 - Some directories contain `Certificate.pdf` which are achievements earned upon course completion.
 
